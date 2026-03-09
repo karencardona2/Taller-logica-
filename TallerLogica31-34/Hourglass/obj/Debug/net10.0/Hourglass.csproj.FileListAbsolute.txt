@@ -1,0 +1,15 @@
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\bin\Debug\net10.0\Hourglass.exe
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\bin\Debug\net10.0\Hourglass.deps.json
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\bin\Debug\net10.0\Hourglass.runtimeconfig.json
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\bin\Debug\net10.0\Hourglass.dll
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\bin\Debug\net10.0\Hourglass.pdb
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.AssemblyInfoInputs.cache
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.AssemblyInfo.cs
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.csproj.CoreCompileInputs.cache
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.sourcelink.json
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.dll
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\refint\Hourglass.dll
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.pdb
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\Hourglass.genruntimeconfig.cache
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\Hourglass\obj\Debug\net10.0\ref\Hourglass.dll

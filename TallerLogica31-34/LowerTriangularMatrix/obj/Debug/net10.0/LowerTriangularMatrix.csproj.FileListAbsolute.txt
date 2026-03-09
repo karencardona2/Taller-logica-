@@ -1,0 +1,15 @@
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\bin\Debug\net10.0\LowerTriangularMatrix.exe
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\bin\Debug\net10.0\LowerTriangularMatrix.deps.json
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\bin\Debug\net10.0\LowerTriangularMatrix.runtimeconfig.json
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\bin\Debug\net10.0\LowerTriangularMatrix.dll
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\bin\Debug\net10.0\LowerTriangularMatrix.pdb
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.AssemblyInfoInputs.cache
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.AssemblyInfo.cs
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.csproj.CoreCompileInputs.cache
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.sourcelink.json
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.dll
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\refint\LowerTriangularMatrix.dll
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.pdb
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\LowerTriangularMatrix.genruntimeconfig.cache
+C:\Repositorio\proyect\TallerLogica31-34\TallerLogica31-34\LowerTriangularMatrix\obj\Debug\net10.0\ref\LowerTriangularMatrix.dll
